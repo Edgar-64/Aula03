@@ -16,7 +16,7 @@ app.get("/sensores", async (req, res) => {
   const { data, error } = await supabase
     .from("sensores")
     .select("*")
-    .order("id serial");
+    .order("id");
     if (error) return res.status(500).json(error);
     res.json(data);
 });
